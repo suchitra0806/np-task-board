@@ -50,7 +50,7 @@ export function TaskCard({ task, labels, onOpen, dragging }: TaskCardProps) {
       {...listeners}
       onClick={() => !isDragging && onOpen(task)}
       className={`group touch-none select-none cursor-grab rounded-xl border border-slate-200 bg-white p-3.5 shadow-sm transition-all hover:-translate-y-0.5 hover:shadow-md active:cursor-grabbing ${
-        dragging ? "rotate-2 shadow-lg ring-2 ring-indigo-300" : ""
+        dragging ? "rotate-2 shadow-lg ring-2 ring-neutral-400" : ""
       }`}
     >
       <div className="mb-2 flex items-start justify-between gap-2">

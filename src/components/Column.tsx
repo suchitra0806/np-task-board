@@ -46,7 +46,7 @@ export function Column({ status, title, tasks, labels, onOpen, onAdd }: ColumnPr
       <div
         ref={setNodeRef}
         className={`flex min-h-[120px] flex-1 flex-col gap-2 overflow-y-auto rounded-xl p-1 transition-colors ${
-          isOver ? "bg-indigo-50/60 ring-2 ring-indigo-200" : ""
+          isOver ? "bg-neutral-200/60 ring-2 ring-neutral-300" : ""
         }`}
       >
         <SortableContext items={tasks.map((t) => t.id)} strategy={verticalListSortingStrategy}>

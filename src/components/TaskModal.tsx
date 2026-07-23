@@ -85,7 +85,7 @@ export function TaskModal({
           value={title}
           onChange={(e) => setTitle(e.target.value)}
           placeholder="Task title"
-          className="mb-3 w-full rounded-lg border border-slate-200 px-3 py-2 text-base font-medium outline-none focus:border-indigo-400 focus:ring-2 focus:ring-indigo-100"
+          className="mb-3 w-full rounded-lg border border-slate-200 px-3 py-2 text-base font-medium outline-none focus:border-neutral-400 focus:ring-2 focus:ring-neutral-200"
         />
 
         <textarea
@@ -93,7 +93,7 @@ export function TaskModal({
           onChange={(e) => setDescription(e.target.value)}
           placeholder="Add a description…"
           rows={3}
-          className="mb-4 w-full resize-none rounded-lg border border-slate-200 px-3 py-2 text-sm outline-none focus:border-indigo-400 focus:ring-2 focus:ring-indigo-100"
+          className="mb-4 w-full resize-none rounded-lg border border-slate-200 px-3 py-2 text-sm outline-none focus:border-neutral-400 focus:ring-2 focus:ring-neutral-200"
         />
 
         <div className="mb-4 grid grid-cols-2 gap-3">
@@ -102,7 +102,7 @@ export function TaskModal({
             <select
               value={priority}
               onChange={(e) => setPriority(e.target.value as Priority)}
-              className="w-full rounded-lg border border-slate-200 px-2.5 py-1.5 text-sm outline-none focus:border-indigo-400"
+              className="w-full rounded-lg border border-slate-200 px-2.5 py-1.5 text-sm outline-none focus:border-neutral-400"
             >
               <option value="low">Low</option>
               <option value="normal">Normal</option>
@@ -115,7 +115,7 @@ export function TaskModal({
               type="date"
               value={dueDate}
               onChange={(e) => setDueDate(e.target.value)}
-              className="w-full rounded-lg border border-slate-200 px-2.5 py-1.5 text-sm outline-none focus:border-indigo-400"
+              className="w-full rounded-lg border border-slate-200 px-2.5 py-1.5 text-sm outline-none focus:border-neutral-400"
             />
           </div>
         </div>
@@ -151,7 +151,7 @@ export function TaskModal({
               onChange={(e) => setNewLabelName(e.target.value)}
               onKeyDown={(e) => e.key === "Enter" && (e.preventDefault(), handleAddLabel())}
               placeholder="New label name"
-              className="flex-1 rounded-lg border border-slate-200 px-2.5 py-1 text-xs outline-none focus:border-indigo-400"
+              className="flex-1 rounded-lg border border-slate-200 px-2.5 py-1 text-xs outline-none focus:border-neutral-400"
             />
             <button
               type="button"
@@ -187,7 +187,7 @@ export function TaskModal({
               type="button"
               disabled={!title.trim() || saving}
               onClick={handleSubmit}
-              className="rounded-lg bg-indigo-600 px-3.5 py-1.5 text-sm font-medium text-white shadow-sm hover:bg-indigo-700 disabled:opacity-40"
+              className="rounded-lg bg-neutral-900 px-3.5 py-1.5 text-sm font-medium text-white shadow-sm hover:bg-black disabled:opacity-40"
             >
               {task ? "Save changes" : "Create task"}
             </button>
